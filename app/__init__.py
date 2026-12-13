@@ -1,0 +1,1 @@
+"""StretchQuest package."""
