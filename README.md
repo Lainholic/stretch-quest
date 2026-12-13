@@ -4,6 +4,12 @@
 
 장시간 코딩이나 PC 작업 중 45분마다 가볍게 몸을 풀 수 있게 도와주는 **코믹북 스타일 미니 타이머 위젯 & 스트레칭 체크 알림창**입니다.
 
+![StretchQuest Break Popup](docs/screenshots/popup.png)
+
+| Floating Timer Widget | Settings (KO / EN / JA) |
+| :---: | :---: |
+| ![Floating Timer Widget](docs/screenshots/widget.png) | ![Settings Dialog](docs/screenshots/settings.png) |
+
 웹캠이나 복잡한 설정 없이 **화면에 뜨는 스트레칭 3가지 체크리스트**만 확인하면 바로 다음 집중 타이머로 넘어갑니다. **한국어 · English · 日本語** 3개국어를 지원합니다.
 
 ## 주요 기능
